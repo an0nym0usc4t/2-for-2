@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>[CASE FILE #074: TITLE PLACEHOLDER]</title>
+  <link rel="stylesheet" href="style.css">
+  <!-- Retro Typewriter & Serif Fonts -->
+  <link href="https://googleapis.com" rel="stylesheet">
+</head>
+<body>
+  <div class="crt-overlay"></div>
+
+  <div class="container">
+    <!-- Header / Case File Banner -->
+    <header class="case-header">
+      <div class="stamp">CONFIDENTIAL // 1974</div>
+      <h1 id="novel-title">[THE NEON RAIN MURDERS]</h1>
+      <p class="subtitle">DETECTIVE: <span id="detective-name">[JACKSON VANCE]</span> | PRECINCT 14</p>
+    </header>
+
+    <main class="desk-layout">
+      <!-- Main Story / Typewriter Paper -->
+      <section class="story-box">
+        <div class="chapter-header">
+          <span id="chapter-label">[CHAPTER I: THE MIDNIGHT CALL]</span>
+          <span id="location-label">[LOCATION: DOWNTOWN OFFICE]</span>
+        </div>
+
+        <!-- Optional Scene Image Placeholder -->
+        <div class="image-placeholder" id="scene-image">
+          <span>[SCENE IMAGE PLACEHOLDER - 16:9]</span>
+        </div>
+
+        <!-- Story Text Area -->
+        <div id="story-text" class="story-text"></div>
+
+        <!-- Interactive Choices -->
+        <div id="choices-container" class="choices-container"></div>
+      </section>
+
+      <!-- Detective's Notebook / Clues Sidebar -->
+      <aside class="notebook-box">
+        <h2>CASE NOTEBOOK</h2>
+        <p class="notebook-hint">Clues collected during your investigation:</p>
+        <ul id="clues-list" class="clues-list">
+          <li class="empty-clue">No clues logged yet...</li>
+        </ul>
+        <button id="restart-btn" class="restart-btn">↺ REOPEN CASE FILE</button>
+      </aside>
+    </main>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
