@@ -20,7 +20,7 @@
         <button id="audio-toggle" class="audio-btn" title="Toggle Typewriter Audio">🔊 SFX: ON</button>
       </div>
       <h1 id="novel-title">TWO IS BETTER THAN ONE</h1>
-      <p class="subtitle">DETECTIVE LT: <span id="detective-name">EDEN MARSHALL</span> | NORTH STRATFORD STATION, E15 (1973)</p>
+      <p class="subtitle">DETECTIVE LT: <span id="detective-name">EDEN MARSHALL</span> | METROPOLITAN POLICE — 18 WEST HAM LANE, E15 4SG (1973)</p>
     </header>
 
     <main class="desk-layout">
@@ -31,26 +31,37 @@
           <span id="location-label">LOCATION: MARSHALL RESIDENCE, E15</span>
         </div>
 
-        <!-- Optional Scene Image Placeholder -->
         <div class="image-placeholder" id="scene-image">
           <span>[EVIDENCE / DAGUERREOTYPE VIEWER - 16:9]</span>
         </div>
 
-        <!-- Story Text Area (Click anywhere inside while typing to reveal full text) -->
         <div id="story-text" class="story-text" title="Click to finish typing immediately"></div>
         <div id="skip-hint" class="skip-hint">[ CLICK TEXT TO SKIP TYPEWRITER ]</div>
 
-        <!-- Interactive Choices -->
         <div id="choices-container" class="choices-container"></div>
       </section>
 
       <!-- Detective's Notebook / Clues Sidebar -->
       <aside class="notebook-box">
-        <h2>CASE NOTEBOOK</h2>
-        <p class="notebook-hint">Anomalies & records logged in 1973:</p>
-        <ul id="clues-list" class="clues-list">
-          <li class="empty-clue">No clues logged yet...</li>
-        </ul>
+        <div>
+          <h2>CASE NOTEBOOK</h2>
+          <p class="notebook-hint">Anomalies & records logged in 1973:</p>
+          <ul id="clues-list" class="clues-list">
+            <li class="empty-clue">No clues logged yet...</li>
+          </ul>
+        </div>
+
+        <!-- Station Reference Card -->
+        <div class="station-card">
+          <h3>PRECINCT RECORD // E15</h3>
+          <p><strong>Stratford Police Station</strong> (Metropolitan Police) — Primary local station offering a 24-hour front counter service, with the Safer Neighbourhoods Team covering local robbery and street crime.</p>
+          <ul>
+            <li><strong>Address:</strong> 18 West Ham Lane, London E15 4SG</li>
+            <li><strong>Front Counter:</strong> Open 24 Hours</li>
+            <li><strong>Emergency:</strong> 999 | <strong>Non-Emergency:</strong> 101</li>
+          </ul>
+        </div>
+
         <button id="restart-btn" class="restart-btn">↺ REOPEN CASE FILE</button>
       </aside>
     </main>
@@ -59,4 +70,5 @@
   <script src="script.js"></script>
 </body>
 </html>
+
 
