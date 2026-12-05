@@ -3,9 +3,11 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>[CASE FILE #074: TITLE PLACEHOLDER]</title>
+  <title>CASE FILE #1842 // THE NORTH STRATFORD ARCHIVES</title>
   <link rel="stylesheet" href="style.css">
-  <!-- Retro Typewriter & Serif Fonts -->
+  <!-- Fixed Retro Typewriter & Monospace Fonts -->
+  <link rel="preconnect" href="https://googleapis.com">
+  <link rel="preconnect" href="https://gstatic.com" crossorigin>
   <link href="https://googleapis.com" rel="stylesheet">
 </head>
 <body>
@@ -14,37 +16,41 @@
   <div class="container">
     <!-- Header / Case File Banner -->
     <header class="case-header">
-      <div class="stamp">CONFIDENTIAL // 1974</div>
-      <h1 id="novel-title">[THE NEON RAIN MURDERS]</h1>
-      <p class="subtitle">DETECTIVE: <span id="detective-name">[JACKSON VANCE]</span> | PRECINCT 14</p>
+      <div class="stamp">UNSOLVED // ARCHIVE 1842</div>
+      <h1 id="novel-title">THE SHADOW OF NORTH STRATFORD</h1>
+      <p class="subtitle">DETECTIVE LT: <span id="detective-name">EDEN MARSHALL</span> | NORTH STRATFORD STATION</p>
     </header>
 
     <main class="desk-layout">
       <!-- Main Story / Typewriter Paper -->
       <section class="story-box">
         <div class="chapter-header">
-          <span id="chapter-label">[CHAPTER I: THE MIDNIGHT CALL]</span>
-          <span id="location-label">[LOCATION: DOWNTOWN OFFICE]</span>
+          <span id="chapter-label">CHAPTER I: THE WEARY MARCH TO DUST</span>
+          <span id="location-label">LOCATION: MARSHALL RESIDENCE</span>
         </div>
 
         <!-- Optional Scene Image Placeholder -->
         <div class="image-placeholder" id="scene-image">
-          <span>[SCENE IMAGE PLACEHOLDER - 16:9]</span>
+          <span>[DAGUERREOTYPE / EVIDENCE VIEWER - 16:9]</span>
         </div>
 
         <!-- Story Text Area -->
-        <div id="story-text" class="story-text"></div>
+        <div id="story-text" class="story-text">
+          <!-- Your story paragraphs will dynamically load here via script.js -->
+        </div>
 
         <!-- Interactive Choices -->
-        <div id="choices-container" class="choices-container"></div>
+        <div id="choices-container" class="choices-container">
+          <!-- Interactive narrative choices will render here -->
+        </div>
       </section>
 
       <!-- Detective's Notebook / Clues Sidebar -->
       <aside class="notebook-box">
-        <h2>CASE NOTEBOOK</h2>
-        <p class="notebook-hint">Clues collected during your investigation:</p>
+        <h2>INVESTIGATION LOG</h2>
+        <p class="notebook-hint">Evidence & anomalies logged during your shift:</p>
         <ul id="clues-list" class="clues-list">
-          <li class="empty-clue">No clues logged yet...</li>
+          <li class="empty-clue">No anomalies logged yet...</li>
         </ul>
         <button id="restart-btn" class="restart-btn">↺ REOPEN CASE FILE</button>
       </aside>
@@ -54,3 +60,4 @@
   <script src="script.js"></script>
 </body>
 </html>
+
