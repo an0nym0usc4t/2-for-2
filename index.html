@@ -3,9 +3,8 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>CASE FILE #1842 // THE NORTH STRATFORD ARCHIVES</title>
+  <title>TWO IS BETTER THAN ONE // CASE FILE #1841</title>
   <link rel="stylesheet" href="style.css">
-  <!-- Fixed Retro Typewriter & Monospace Fonts -->
   <link rel="preconnect" href="https://googleapis.com">
   <link rel="preconnect" href="https://gstatic.com" crossorigin>
   <link href="https://googleapis.com" rel="stylesheet">
@@ -16,9 +15,12 @@
   <div class="container">
     <!-- Header / Case File Banner -->
     <header class="case-header">
-      <div class="stamp">UNSOLVED // ARCHIVE 1842</div>
-      <h1 id="novel-title">THE SHADOW OF NORTH STRATFORD</h1>
-      <p class="subtitle">DETECTIVE LT: <span id="detective-name">EDEN MARSHALL</span> | NORTH STRATFORD STATION</p>
+      <div class="header-top">
+        <div class="stamp">UNSOLVED // ARCHIVE 1841</div>
+        <button id="audio-toggle" class="audio-btn" title="Toggle Typewriter Audio">🔊 SFX: ON</button>
+      </div>
+      <h1 id="novel-title">TWO IS BETTER THAN ONE</h1>
+      <p class="subtitle">DETECTIVE LT: <span id="detective-name">EDEN MARSHALL</span> | NORTH STRATFORD STATION, E15 (1973)</p>
     </header>
 
     <main class="desk-layout">
@@ -26,31 +28,28 @@
       <section class="story-box">
         <div class="chapter-header">
           <span id="chapter-label">CHAPTER I: THE WEARY MARCH TO DUST</span>
-          <span id="location-label">LOCATION: MARSHALL RESIDENCE</span>
+          <span id="location-label">LOCATION: MARSHALL RESIDENCE, E15</span>
         </div>
 
         <!-- Optional Scene Image Placeholder -->
         <div class="image-placeholder" id="scene-image">
-          <span>[DAGUERREOTYPE / EVIDENCE VIEWER - 16:9]</span>
+          <span>[EVIDENCE / DAGUERREOTYPE VIEWER - 16:9]</span>
         </div>
 
-        <!-- Story Text Area -->
-        <div id="story-text" class="story-text">
-          <!-- Your story paragraphs will dynamically load here via script.js -->
-        </div>
+        <!-- Story Text Area (Click anywhere inside while typing to reveal full text) -->
+        <div id="story-text" class="story-text" title="Click to finish typing immediately"></div>
+        <div id="skip-hint" class="skip-hint">[ CLICK TEXT TO SKIP TYPEWRITER ]</div>
 
         <!-- Interactive Choices -->
-        <div id="choices-container" class="choices-container">
-          <!-- Interactive narrative choices will render here -->
-        </div>
+        <div id="choices-container" class="choices-container"></div>
       </section>
 
       <!-- Detective's Notebook / Clues Sidebar -->
       <aside class="notebook-box">
-        <h2>INVESTIGATION LOG</h2>
-        <p class="notebook-hint">Evidence & anomalies logged during your shift:</p>
+        <h2>CASE NOTEBOOK</h2>
+        <p class="notebook-hint">Anomalies & records logged in 1973:</p>
         <ul id="clues-list" class="clues-list">
-          <li class="empty-clue">No anomalies logged yet...</li>
+          <li class="empty-clue">No clues logged yet...</li>
         </ul>
         <button id="restart-btn" class="restart-btn">↺ REOPEN CASE FILE</button>
       </aside>
