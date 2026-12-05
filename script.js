@@ -11,7 +11,8 @@ const nodes = {
     ch: "CHAPTER I: The Weary March To Dust",
     loc: "Marshall Residence",
     img: "[IMAGE LABEL]",
-    text: "Write your first scene paragraph here.\n\nUse \\n\\n to separate paragraphs.",
+    text: "Eden stood before the mirror, glaring at his likeness with an almost hostile grievance. He averted his gaze from the whole of his countenance, fixing instead upon the bruised, hollow shadows beneath his eyes. He tapped them with a frantic softness—a vain attempt to conjure away the months of accumulated stress that had worn his spirit to the bone.\n\nHis dear wife called out to him fretfully, \"Honey, are you alright?\" He sighed wearily, washing his face before shaking his head. Not only were his colleagues belittling him for his complexion, despite his high rank, but the lack of cases was making his salary drop. Not to mention his pregnant wife.\n\nMargaret strode to the bathroom, her footsteps heavy with sudden purpose. She pressed her hands upon his tense shoulders, seeking to soothe the coiled tension within him. Eden exhaled a hollow, simulated smile. He leaned his frame against her, yet held back, keeping a cautious distance.\n\n\"It's going to be alright.\" She murmured.",
+    clue: "Margaret is expecting; finances are tight at the station.",
     clue: "Optional clue added to the notebook (or delete this line).",
     choices: [
       { text: "Next scene button text →", next: "scene2" }
