@@ -272,3 +272,39 @@ body {
   }
 }
 
+/* Station Reference Card in Sidebar */
+.station-card {
+  background: rgba(15, 13, 12, 0.65);
+  border: 1px dashed var(--border-color);
+  padding: 12px 14px;
+  margin-bottom: 16px;
+  font-size: 0.8rem;
+  color: var(--text-muted);
+  line-height: 1.5;
+}
+
+.station-card h3 {
+  font-family: 'Special Elite', cursive;
+  color: var(--amber);
+  font-size: 0.95rem;
+  margin-bottom: 6px;
+  letter-spacing: 1px;
+}
+
+.station-card p {
+  margin-bottom: 8px;
+}
+
+.station-card ul {
+  list-style: none;
+  border-top: 1px solid var(--border-color);
+  padding-top: 8px;
+}
+
+.station-card li {
+  margin-bottom: 4px;
+}
+
+.station-card strong {
+  color: var(--text-main);
+}
