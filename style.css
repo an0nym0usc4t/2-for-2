@@ -54,6 +54,13 @@ body {
   position: relative;
 }
 
+.header-top {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 10px;
+}
+
 .stamp {
   display: inline-block;
   color: var(--crimson);
@@ -63,7 +70,22 @@ body {
   font-size: 0.85rem;
   letter-spacing: 2px;
   transform: rotate(-2deg);
-  margin-bottom: 10px;
+}
+
+.audio-btn {
+  background: #1a1715;
+  border: 1px solid var(--border-color);
+  color: var(--amber);
+  padding: 5px 12px;
+  font-family: 'Courier Prime', monospace;
+  font-size: 0.85rem;
+  cursor: pointer;
+  transition: 0.2s;
+}
+
+.audio-btn:hover {
+  border-color: var(--amber);
+  background: #26211d;
 }
 
 .case-header h1 {
@@ -121,8 +143,34 @@ body {
 .story-text {
   font-size: 1.05rem;
   min-height: 150px;
-  margin-bottom: 28px;
+  margin-bottom: 14px;
   white-space: pre-line;
+  cursor: pointer;
+}
+
+/* Blinking Typewriter Cursor */
+.typing-cursor::after {
+  content: "█";
+  color: var(--amber);
+  margin-left: 3px;
+  animation: blink 0.75s step-end infinite;
+}
+
+@keyframes blink {
+  50% { opacity: 0; }
+}
+
+.skip-hint {
+  font-size: 0.75rem;
+  color: var(--text-muted);
+  text-align: right;
+  margin-bottom: 18px;
+  opacity: 0;
+  transition: opacity 0.2s;
+}
+
+.skip-hint.visible {
+  opacity: 1;
 }
 
 /* Choices */
@@ -141,6 +189,7 @@ body {
   font-family: 'Courier Prime', monospace;
   font-size: 1rem;
   cursor: pointer;
+  animation: fadeIn 0.35s ease forwards;
   transition: all 0.2s ease;
 }
 
@@ -188,6 +237,7 @@ body {
   border-left: 3px solid var(--amber);
   margin-bottom: 8px;
   font-size: 0.9rem;
+  animation: fadeIn 0.4s ease forwards;
 }
 
 .clues-list li.empty-clue {
@@ -211,8 +261,14 @@ body {
   color: #fff;
 }
 
+@keyframes fadeIn {
+  from { opacity: 0; transform: translateY(4px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+
 @media (max-width: 768px) {
   .desk-layout {
     grid-template-columns: 1fr;
   }
 }
+
